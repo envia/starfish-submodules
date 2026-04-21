@@ -151,8 +151,8 @@ def filter_digit(num):
 
 if __name__ == "__main__":
   argparser = argparse.ArgumentParser()
-  argparser.add_argument("root_path", help="root directiory to start")
-  argparser.add_argument("out_path", help="out directiory to write file")
+  argparser.add_argument("root_path", help="root directory to start")
+  argparser.add_argument("out_path", help="out directory to write file")
   argparser.add_argument("-f", "--file", help="specify an idl file")
   argparser.add_argument("-l", "--log-idl", action='store_true',
                          dest="log_idl", help="flag to log idl")

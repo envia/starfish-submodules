@@ -67,8 +67,8 @@ BlobBinding.cpp
 * (Add Here)
 
 # Reference
-* [WebIDL Spec: lastest published](https://www.w3.org/TR/WebIDL-1/)
-* [WebIDL Spec: lastest editor's draft](https://heycam.github.io/webidl/)
+* [WebIDL Spec: latest published](https://www.w3.org/TR/WebIDL-1/)
+* [WebIDL Spec: latest editor's draft](https://heycam.github.io/webidl/)
 * [WebIDL in Blink](https://www.chromium.org/blink/webidl)
 * [Jinja](http://jinja.pocoo.org/)
 * [Python Lex-Yacc](http://www.dabeaz.com/ply/)

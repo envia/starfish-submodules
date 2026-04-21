@@ -79,7 +79,7 @@ class {{ name }} : public gc {
     //
     // This class is designed for TEMPORARY using,
     // for passing JS variables in binding code.
-    // It is not recommanded to use it for other than JS binding.
+    // It is not recommended to use it for other than JS binding.
     //
     // Since it does not generate a GC descriptor,
     // having a long lifetime instance can be risky.

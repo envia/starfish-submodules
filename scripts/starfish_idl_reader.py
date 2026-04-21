@@ -424,7 +424,7 @@ class StarfishIDLReader():
 
     if result.get('reflect') and type(result['reflect']) is bool:
       result['reflect'] = result['name'];
-    # genarate getter ir
+    # generate getter ir
     getter = {}
     CHECK_NOT_NONE(type_ir)
     IRUtils.set_prop_to_dict(getter, 'kind', 'Operation')
@@ -438,7 +438,7 @@ class StarfishIDLReader():
     IRUtils.set_prop_to_dict(getter, 'return', type_ir)
     IRUtils.set_prop_to_dict(result, 'getter', getter)
 
-    # genarate setter ir
+    # generate setter ir
     if has_setter:
       setter = {}
       arg_ir = {}

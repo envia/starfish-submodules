@@ -217,7 +217,7 @@ class IDLLexer(object):
 # Tokenizer
 #
 # The token function returns the next token provided by IDLLexer for matching
-# against the leaf paterns.
+# against the leaf patterns.
 #
   def token(self):
     tok = self.Lexer().token()

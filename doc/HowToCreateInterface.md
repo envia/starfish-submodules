@@ -45,13 +45,13 @@ Then from native side, the interface should be like below.
 #define __StarfishHTMLCollection__
 
 #include "binding/ScriptWrappable.h" // (1) This is the `interface` without `parent`, so it has to inheirt `ScriptWrappable`.
-#include "dom/NodeList.h" // (2) Due to internal implmentation
+#include "dom/NodeList.h" // (2) Due to internal implementation
 #include "dom/NodeListImpl.h" // same with (2)
 
 namespace Starfish {
 
 class Node; // (4) same with (2)
-class Element; // (5) We forward delcared `TypeRef` type `Element`.
+class Element; // (5) We forward declared `TypeRef` type `Element`.
 
 class HTMLCollection : public ScriptWrappable { // (6) same with (1)
   size_t length() const;

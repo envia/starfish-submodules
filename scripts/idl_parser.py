@@ -117,8 +117,8 @@ def TokenTypeName(t):
 #
 # The Parser inherits the from the Lexer to provide PLY with the tokenizing
 # definitions.  Parsing patterns are encoded as functions where p_<name> is
-# is called any time a patern matching the function documentation is found.
-# Paterns are expressed in the form of:
+# is called any time a pattern matching the function documentation is found.
+# Patterns are expressed in the form of:
 # """ <new item> : <item> ....
 #                | <item> ...."""
 #
@@ -1158,7 +1158,7 @@ class IDLParser(object):
 # Production is the set of items sent to a grammar rule resulting in a new
 # item being returned.
 #
-# cls - The type of item being producted
+# cls - The type of item being produced
 # p - Is the Yacc production object containing the stack of items
 # index - Index into the production of the name for the item being produced.
 # childlist - The children of the new item
@@ -1217,7 +1217,7 @@ class IDLParser(object):
 #
 # BuildError
 #
-# Build and Errror node as part of the recovery process.
+# Build and Error node as part of the recovery process.
 #
 #
   def BuildError(self, p, prod):

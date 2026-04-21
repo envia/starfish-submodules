@@ -33,7 +33,7 @@
 | constructor | [Constructor Object](#constructor-object) |
 | named_constructor | [Operation Object](#operation-object)<br>*Ref: HTMLImageElement.idl, HTMLAudioElement.idl* |
 | parent | [Interface Object](#interface-object) |
-| decriptor | [Descriptor Object](#descriptor-object)<br>*Ref: DOMTokenList.idl, HTMLCollection.idl, NamedNodeMap.idl* |
+| descriptor | [Descriptor Object](#descriptor-object)<br>*Ref: DOMTokenList.idl, HTMLCollection.idl, NamedNodeMap.idl* |
 | serializer | [Serializer Object](#serializer-object)<br>*Ref: DOMQuad.idl* |
 | iterable | [Type Object](#type-object)<br>*Ref: DOMTokenList.idl* |
 | maplike | [Maplike Object](#maplike-object)<br>*Ref: RTCStatsReport.idl* |
@@ -113,7 +113,7 @@ Extend [Operation Object](#operation-object)
 | return | [Return Object](#return-object) (*Empty in case of Constructor Object*) |
 | raises_exception | `Boolean` |
 | min_passing_count | `Integer` (*Minimum argument count to call native function*) |
-| min_passed_count | `Integer` (*Minumun argument count from JS*) |
+| min_passed_count | `Integer` (*Minimum argument count from JS*) |
 | static | `Boolean`<br>*Ref: DOMPoint.idl* |
 | stringifier | `Boolean`<br>*Ref: DOMTokenList.idl* |
 | force_deny_strict | `Boolean` |
