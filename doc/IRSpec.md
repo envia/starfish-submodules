@@ -121,7 +121,7 @@ Extend [Operation Object](#operation-object)
 | unforgeable | `Boolean` |
 | rename | `String`<br>*Ref: HTMLSourceElement.idl* |
 | unimplemented | `Boolean` |
-| conditions | `List` of `Integer` (*Distinguishable typed argument indice*)<br>*Only used when Multioperation. |
+| conditions | `List` of `Integer` (*Distinguishable typed argument indices*)<br>*Only used when Multioperation. |
 | enumerable | `Boolean` (*Only used for interface getter*)<br>*Ref: HTMLCollection.idl* |
 | flags | `Set` of [Flags](#flags)<br>STARFISH_* |
 

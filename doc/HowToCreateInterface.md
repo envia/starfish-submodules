@@ -4,7 +4,7 @@
 * Find idl on the web, if there're duplicated spec, then put much priority `whatwg` to `w3c`.
 * Locate idl where you want to implement `interface`, and modify idl conforming to our style, and mark attributes if needs.
 * Add module in macro `STARFISH_ENUM_LAZY_BINDING_NAMES`. Currently you can find this `ScriptBindingInstance.h`, but it is now under development, so maybe it can be located in different file.
-* Generate class according to idl. please refer to [Type Conversion](#type-conversion), [Header Hierarchy](#header-hierarchy) and [Document and Starfish Hodable](#document-and-starfish-holdable)
+* Generate class according to idl. Please refer to [Type Conversion](#type-conversion), [Header Hierarchy](#header-hierarchy) and [Document and Starfish Holdable](#document-and-starfish-holdable)
 * Declare `virtual void init(ScriptBindingInstance* instance) override` and `virtual bool is###() const override` functions.
 
 ### Type Conversion
@@ -24,13 +24,13 @@
 | object | ScriptObject |
 | any | ScriptValue |
 | Sequence<T> | GCVector<T> |
-| dicrionary | [How to create dictionary](/doc/HowToCreateDictionary.md) |
+| dictionary | [How to create dictionary](/doc/HowToCreateDictionary.md) |
 | enum | [How to create enum](/doc/HowToCreateEnum.md) |
 | XXX | XXX* (e.g. EventTarget -> EventTarget*, Node -> Node*) |
 | *? | Wrap Nullable<T> if T is primitive type, DOMString or dictionary, otherwise use pointer as raw (e.g, DOMString should be converted to `Nullable<String*>`) |
 
 ### Header Hierarchy
-Basically every interface inherits `ScriptWrappable`. Starting from `ScriptWrappable`, the inheritance flows down to the specific interface. if the `interface` you want to implement has a `parent interface`, then it is enough to include parent, nothing more needed. Otherwise just include `ScriptWrappable`. What if there are some `interfaces` given as `TypeRef(such as pointer referencing to interface)` or `Dictionary`, then please use `Forward Declaration` as possible.(In some cases, we can't use `Forward Declaration`, if we use some type as `value type(Type a;)` or `reference type(Type& a;)` from native side) For example, if you have a idl like below.
+Basically every interface inherits `ScriptWrappable`. Starting from `ScriptWrappable`, the inheritance flows down to the specific interface. If the `interface` you want to implement has a `parent interface`, then it is enough to include parent, nothing more needed. Otherwise just include `ScriptWrappable`. What if there are some `interfaces` given as `TypeRef(such as pointer referencing to interface)` or `Dictionary`, then please use `Forward Declaration` as possible.(In some cases, we can't use `Forward Declaration`, if we use some type as `value type(Type a;)` or `reference type(Type& a;)` from native side) For example, if you have a idl like below.
 ```
 [Exposed=Window]
 interface HTMLCollection {
@@ -44,7 +44,7 @@ Then from native side, the interface should be like below.
 #ifndef __StarfishHTMLCollection__
 #define __StarfishHTMLCollection__
 
-#include "binding/ScriptWrappable.h" // (1) This is the `interface` without `parent`, so it has to inheirt `ScriptWrappable`.
+#include "binding/ScriptWrappable.h" // (1) This is the `interface` without `parent`, so it has to inherit `ScriptWrappable`.
 #include "dom/NodeList.h" // (2) Due to internal implementation
 #include "dom/NodeListImpl.h" // same with (2)
 

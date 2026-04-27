@@ -8,7 +8,7 @@
 #
 # IDL Parser
 #
-# The parser is uses the PLY yacc library to build a set of parsing rules based
+# The parser uses the PLY yacc library to build a set of parsing rules based
 # on WebIDL.
 #
 # WebIDL, and WebIDL grammar can be found at:

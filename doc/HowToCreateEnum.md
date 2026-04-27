@@ -33,7 +33,7 @@ public:
 ### 3. Declare getter / setter methods to header file
 
 Declare getter / setter methods for type `String*` and type `enum` itself like below. Because even if it is required to return `enum` and get argument of type `enum`, on the script side, developer get return value of `DOMString` and provide argument value of `DOMString`. So on binding, binding codes will only use methods for type `String*`. But for internal development we also remain methods for `enum`.
-(Node that, this is why we named *mode* for `String*` and *modeValue* for `enum`.)
+(Note that, this is why we named *mode* for `String*` and *modeValue* for `enum`.)
 
 ```c++
 // SourceBuffer.h
@@ -62,6 +62,6 @@ public:
 };
 ```
 
-### 3. Implement the rest
+### 4. Implement the rest
 
 Implement declared methods of SourceBuffer class.

@@ -135,7 +135,7 @@ class StarfishIRHandler():
              attr['getter']['return']['name'] == 'boolean'):
         print('Wrong use of "Reflect" on ' + self.processing['name'] + '.' + attr['name'])
         print('Check below conditions')
-        print('> Interface should inherited Element')
+        print('> Interface should inherit from Element')
         print('> Attribute type should be String or Boolean')
         print('> Attribute type is not nullable')
         sys.exit(1)

@@ -39,7 +39,7 @@ def __indent(text):
     return ''.join('   '+line for line in text.splitlines(True))
 
 __SKIP_DUMP_NAMES = [
-  'ERRORS', 'WARNINGS', 'FILENAME', 'POSSITION', 'LINENO'
+  'ERRORS', 'WARNINGS', 'FILENAME', 'POSITION', 'LINENO'
 ]
 def dump_node(node):
   result = '[%s]' % node.GetClass()
@@ -106,7 +106,7 @@ _hd_extattr_no_interfaceobj = partial(_hd_extattr_bool_t, 'NoInterfaceObject', '
 _hd_extattr_partial_interface = partial(_hd_extattr_bool_t, 'PartialInterface', 'partial_interface', True)
 _hd_extattr_custom = partial(_hd_extattr_value_t, 'Custom', 'custom', True)
 _hd_extattr_putforward = partial(_hd_extattr_value_t, 'PutForwards', 'put_forwards', None)
-_hd_extattr_raise_expection = partial(_hd_extattr_value_t, 'RaisesException', 'raises_exception', True)
+_hd_extattr_raise_exception = partial(_hd_extattr_value_t, 'RaisesException', 'raises_exception', True)
 _hd_extattr_cross_origin = partial(_hd_extattr_value_t, 'CrossOrigin', 'cross_origin', True)
 _hd_extattr_force_deny_strict = partial(_hd_extattr_bool_t, 'ForceDenyStrictMode', 'force_deny_strict', True)
 _hd_extattr_callwith = partial(_hd_extattr_value_t, 'CallWith', 'call_with', None)
@@ -401,7 +401,7 @@ class StarfishIDLReader():
                           _hd_extattr_rename,
                           _hd_extattr_unforgeable,
                           _hd_extattr_custom,
-                          _hd_extattr_raise_expection,
+                          _hd_extattr_raise_exception,
                           _hd_extattr_putforward,
                           _hd_extattr_reflect,
                           _hd_extattr_cross_origin,
@@ -481,7 +481,7 @@ class StarfishIDLReader():
                           _hd_extattr_unforgeable,
                           _hd_extattr_notenumerable,
                           _hd_extattr_custom,
-                          _hd_extattr_raise_expection,
+                          _hd_extattr_raise_exception,
                           _hd_extattr_force_deny_strict,
                           _hd_extattr_callwith,
                           _hd_extattr_cross_origin,
@@ -664,7 +664,7 @@ class StarfishIDLReader():
                           _hd_extattr_custom_descriptor,
                           _hd_extattr_serializable,
                           _hd_extattr_transferable,
-                          _hd_extattr_raise_expection,
+                          _hd_extattr_raise_exception,
                           _hd_extattr_cereactions,
                           _hd_extattr_exposed])
       elif _is_class(child, 'Maplike'):
