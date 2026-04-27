@@ -420,7 +420,8 @@ class IDLParser(object):
 
   # [25]
   def p_ImplementsStatement(self, p):
-    """ImplementsStatement : identifier IMPLEMENTS identifier ';'"""
+    """ImplementsStatement : identifier IMPLEMENTS identifier ';'
+                           | identifier INCLUDES identifier ';'"""
     name = self.BuildAttribute('REFERENCE', p[3])
     p[0] = self.BuildNamed('Implements', p, 1, name)
 
@@ -657,6 +658,7 @@ class IDLParser(object):
   # [52]
   def p_OptionalIdentifier(self, p):
     """OptionalIdentifier : identifier
+                          | INCLUDES
                           |"""
     if len(p) > 1:
       p[0] = p[1]
@@ -826,6 +828,7 @@ class IDLParser(object):
                            | EXCEPTION
                            | GETTER
                            | IMPLEMENTS
+                           | INCLUDES
                            | INHERIT
                            | LEGACYCALLER
                            | PARTIAL
