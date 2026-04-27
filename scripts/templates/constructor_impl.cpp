@@ -44,9 +44,9 @@ static ValueRef* {{ name|lower }}Constructor(ExecutionStateRef* state, ValueRef*
     {% if min_passed_count != 0 %}
     size_t argCount = argc;
     if (argCount < {{ min_passed_count }}) {
-        {% set siz = min_passed_count|digit + 1 %}
-        char buffer[{{ siz }}];
-        snprintf(buffer, {{ siz }}, "%zu", argCount);
+        {% set size = min_passed_count|digit + 1 %}
+        char buffer[{{ size }}];
+        snprintf(buffer, {{ size }}, "%zu", argCount);
         COMPOSE_MESSAGE(reason, ARGS_NOT_ENOUGH, "{{ min_passed_count }}", buffer);
         COMPOSE_MESSAGE(msg, FAILED_TO_CONSTRUCT, "{{ name }}", reason);
         THROW_EXCEPTION(msg);
