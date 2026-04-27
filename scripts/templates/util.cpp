@@ -361,7 +361,7 @@ if (!std::isfinite({{names.vname}})) {
             {% endif %}
         {% elif arg.type.kind == "UnionType" %}
             {% if arg.default == 'false' or arg.default == 'true' %}
-    {{ '%s %s = %s::createboolean(%s);'|format(type_exp, names.vname,type_exp,arg.default) }}
+    {{ '%s %s = %s::createBoolean(%s);'|format(type_exp, names.vname,type_exp,arg.default) }}
             {% else %}
     {{ '%s %s = %s;'|format(type_exp, names.vname, arg.default) }}
             {% endif %}
